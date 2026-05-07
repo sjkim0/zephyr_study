@@ -2,3 +2,5 @@ _1_helloworld/hello_world/build/
 _1_helloworld/hello_world/.vscode/
 _2_blink/blinky/build/
 _2_blink/blinky/.vscode/
+_3_blink_pwm/blinky_pwm/build/
+_3_blink_pwm/blinky_pwm/.vscode/
