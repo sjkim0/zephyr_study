@@ -1,0 +1,13 @@
+/ {
+	/* # aliase 이름에는 _문자가 들어갈 수 없다.
+	 * Node lable에는 _문자가 들어갈 수 있다.
+	 */
+	aliases {
+		my-pwm-led = &red_pwm_led;
+	};
+};
+
+&yellow_led {
+	gpios = <&gpiob 7 GPIO_ACTIVE_HIGH>;
+	label = "Old Nucleo version LD2";
+};
