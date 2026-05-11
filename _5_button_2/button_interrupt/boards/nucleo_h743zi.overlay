@@ -1,0 +1,7 @@
+/ {
+	/* overlay {} 끝에는 세밐로론이 필요하다. */
+	aliases {
+		/delete-property/ sw0;
+		my-button = &user_button;
+	};
+};

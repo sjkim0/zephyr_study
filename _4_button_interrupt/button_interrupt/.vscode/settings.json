@@ -1,0 +1,19 @@
+{
+    "zephyr-workbench.westWorkspace": "c:\\Users\\ksj10\\Desktop\\_0_programs\\_0_IDE\\_0_MCU\\_7_ZEPHYR\\_0_V4_4_0_WORKSPACE",
+    "zephyr-workbench.board": "nucleo_h743zi",
+    "zephyr-workbench.toolchain": "zephyr_sdk",
+    "zephyr-workbench.sdk": "c:\\Users\\ksj10\\Desktop\\_0_programs\\_0_IDE\\_0_MCU\\_7_ZEPHYR\\_1_TOOLCHAIN\\zephyr-sdk-1.0.1",
+    "zephyr-workbench.build.pristine": "auto",
+    "zephyr-workbench.build.configurations": [
+        {
+            "name": "primary",
+            "board": "nucleo_h743zi",
+            "active": "true",
+            "default-runner": "openocd"
+        }
+    ],
+    "cmake.configureOnOpen": false,
+    "cmake.enableAutomaticKitScan": false,
+    "C_Cpp.default.compilerPath": "c:\\Users\\ksj10\\Desktop\\_0_programs\\_0_IDE\\_0_MCU\\_7_ZEPHYR\\_1_TOOLCHAIN\\zephyr-sdk-1.0.1\\gnu\\arm-zephyr-eabi\\bin\\arm-zephyr-eabi-gcc",
+    "C_Cpp.default.compileCommands": "${workspaceFolder}\\build\\primary\\compile_commands.json"
+}
